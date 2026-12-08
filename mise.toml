@@ -30,7 +30,7 @@ betterleaks = "v1.10.1"
 pnpm = "11"
 
 # Infrastructure
-"aqua:hashicorp/terraform" = "1.17.2"
+"aqua:hashicorp/terraform" = "1.17.3"
 
 
 # ================================================================
